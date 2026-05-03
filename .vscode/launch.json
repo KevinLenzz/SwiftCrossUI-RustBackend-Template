@@ -1,0 +1,44 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:HelloWorld}",
+            "name": "Debug HelloWorld",
+            "target": "HelloWorld",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug HelloWorld"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:HelloWorld}",
+            "name": "Release HelloWorld",
+            "target": "HelloWorld",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release HelloWorld"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SwiftCrossUI-RustBackend-Template}",
+            "name": "Debug SwiftCrossUI-RustBackend-Template",
+            "target": "SwiftCrossUI-RustBackend-Template",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug SwiftCrossUI-RustBackend-Template"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SwiftCrossUI-RustBackend-Template}",
+            "name": "Release SwiftCrossUI-RustBackend-Template",
+            "target": "SwiftCrossUI-RustBackend-Template",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release SwiftCrossUI-RustBackend-Template"
+        }
+    ]
+}

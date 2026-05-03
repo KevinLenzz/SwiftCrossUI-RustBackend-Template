@@ -1,0 +1,6 @@
+format_version = 3
+
+[apps.SwiftCrossUI-RustBackend-Template]
+identifier = 'com.example.SwiftCrossUI-RustBackend-Template'
+product = 'SwiftCrossUI-RustBackend-Template'
+version = '0.1.0'

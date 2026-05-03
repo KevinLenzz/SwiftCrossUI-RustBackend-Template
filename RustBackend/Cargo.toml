@@ -1,0 +1,13 @@
+[package]
+name = "rust-backend"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["staticlib"]
+
+[build-dependencies]
+swift-bridge-build = "0.1"
+
+[dependencies]
+swift-bridge = { version = "0.1", features = ["async"] }

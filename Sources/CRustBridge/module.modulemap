@@ -1,0 +1,4 @@
+module CRustBridge {
+    umbrella header "shim.h"
+    export *
+}

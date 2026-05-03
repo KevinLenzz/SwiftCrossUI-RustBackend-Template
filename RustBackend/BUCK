@@ -1,0 +1,19 @@
+load("//:consts.bzl", "RUST_CRATE_NAME", "RUST_LIB_NAME")
+
+genrule(
+    name = "rust-output",
+    srcs = glob(["src/**/*.rs"]) + ["Cargo.toml", "build.rs"],
+    out = "rust-dist",
+    bash = """
+        cd "$SRCDIR"
+        export CARGO_TARGET_DIR="$TMP/target"
+        cargo build
+        mkdir -p "$OUT"/lib "$OUT"/generated/rust-backend
+        cp "$TMP"/target/debug/lib{a}.a "$OUT"/lib/
+        cp generated/SwiftBridgeCore.swift "$OUT"/generated/
+        cp generated/SwiftBridgeCore.h "$OUT"/generated/
+        cp generated/rust-backend/rust-backend.swift "$OUT"/generated/
+        cp generated/rust-backend/rust-backend.h "$OUT"/generated/rust-backend/
+    """.format(a = RUST_LIB_NAME),
+    visibility = ["//..."],
+)
